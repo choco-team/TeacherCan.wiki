@@ -7,8 +7,12 @@
 
 ## 폴더 구조
 
-### public
-#### app
-라우팅 관련 파일 (error.tsx, layout.tsx, loading.tsx, not-found.tsx, page.tsx)
-### src
+<details>
+<summary>토글 접기/펼치기</summary>
+<div markdown="1">
+
+텍스트 , 이미지 등등 입력
+
+</div>
+</details>
 
