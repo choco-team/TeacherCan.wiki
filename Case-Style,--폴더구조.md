@@ -1,10 +1,6 @@
 ## Case Style
 
-{| class="wikitable"
-|-
-! 표 제목 !! 표 제목
-|-
-| 예시 || 예시
-|-
-| 예시 || 예시
-|}
+| Command    | Description                                    |
+| ---------- | ---------------------------------------------- |
+| git status | List all new or modified files                 |
+| git diff   | Show file differences that haven't been staged |
