@@ -10,9 +10,7 @@
 <details> <summary>public</summary>
     <details> <summary>&emsp;favicon</summary>
     </details>
-</details>
-
-<details> <summary>src</summary>
+</details><details> <summary>src</summary>
     <details> <summary>&emsp;app</summary>
         &emsp;&emsp;라우팅 관련 파일 (error.tsx, layout.tsx, loading.tsx, not-found.tsx, page.tsx)
     </details>
