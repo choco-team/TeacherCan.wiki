@@ -10,11 +10,11 @@
 <details>
 <summary>public</summary>
 
-<details>
-<summary>&emsp;토글 접기/펼치기</summary>
-텍스트 , 이미지 등등 입력
-
+&emsp;<details>
+<summary>&emsp;favicon</summary>
 </details>
 
 </details>
+
+
 
