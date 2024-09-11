@@ -10,7 +10,7 @@
 <details>
 <summary>public</summary>
 
-&emsp;<details>
+<details>
 <summary>&emsp;favicon</summary>
 </details>
 
