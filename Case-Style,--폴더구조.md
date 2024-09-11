@@ -8,15 +8,20 @@
 ## 폴더 구조
 
 <details> <summary>public</summary>
-   <details> <summary>&emsp;favicon</summary>
-   </details>
+    <details> <summary>&emsp;favicon</summary>
+    </details>
 </details>
 
 <details> <summary>src</summary>
-   <details> <summary>&emsp;app</summary>
-      &emsp;&emsp;라우팅 관련 파일 (error.tsx, layout.tsx, loading.tsx, not-found.tsx, page.tsx)
-   </details>
+    <details> <summary>&emsp;app</summary>
+        &emsp;&emsp;라우팅 관련 파일 (error.tsx, layout.tsx, loading.tsx, not-found.tsx, page.tsx)
+    </details>
 </details>
 
+<details> <summary>.env</summary>
+   환경변수
+</details>
 
+<details> <summary>기타 설정 파일들</summary>
+</details>
 
