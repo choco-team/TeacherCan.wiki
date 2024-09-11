@@ -9,17 +9,12 @@
 
 <details>
 <summary>public</summary>
-<div markdown="1">
 
 <details>
-&ensp;<summary>&ensp;토글 접기/펼치기</summary>
-<div markdown="2">
-
+<summary>&emsp;토글 접기/펼치기</summary>
 텍스트 , 이미지 등등 입력
 
-</div>
 </details>
 
-</div>
 </details>
 
