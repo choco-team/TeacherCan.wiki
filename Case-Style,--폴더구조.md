@@ -8,12 +8,12 @@
 ## 폴더 구조
 
 <details>
-<summary>토글 접기/펼치기</summary>
+<summary>public</summary>
 <div markdown="1">
-ㅁㄴㅇ
+
 <details>
 &ensp;<summary>&ensp;토글 접기/펼치기</summary>
-<div markdown="1">
+<div markdown="2">
 
 텍스트 , 이미지 등등 입력
 
